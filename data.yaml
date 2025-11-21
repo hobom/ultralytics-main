@@ -1,5 +1,7 @@
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
 train: D:/Code/Python/ultralytics-main/dataset/images\train
 val: D:/Code/Python/ultralytics-main/dataset/images/val
 
 nc: 3
-names: ['person', 'down', '10+']
+names: ["person", "down", "10+"]
