@@ -31,7 +31,7 @@ def remove_samples_with_high_class_labels(dataset_root):
             continue
 
         # 获取所有标签文件
-        label_files = glob.glob(os.path.join(labels_dir, "*.txt"))
+        label_files = glob.glob(os.path.join(labels_dir, "person*.txt"))
 
         for label_file in label_files:
             should_remove = False

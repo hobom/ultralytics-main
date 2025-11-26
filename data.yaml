@@ -1,5 +1,5 @@
 train: D:/Code/Python/ultralytics-main/dataset/images\train
 val: D:/Code/Python/ultralytics-main/dataset/images/val
 
-nc: 3
-names: ['person', 'down', '10+']
+nc: 2
+names: ['person', 'down']

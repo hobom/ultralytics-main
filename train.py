@@ -10,5 +10,6 @@ if __name__ == '__main__':
         data='data.yaml',
         epochs=500,
         imgsz=640,
-        batch=4,
+        batch=16,
+        degrees=0.0,    # 禁用旋转
     )
