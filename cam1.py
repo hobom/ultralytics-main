@@ -1,10 +1,14 @@
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
 # -*- coding: utf-8 -*-
-import cv2
-from ultralytics import YOLO
 import time
 
+import cv2
+
+from ultralytics import YOLO
+
 # model = YOLO('./runs/train/exp4/weights/best.pt')
-model = YOLO('./best.pt')
+model = YOLO("./best.pt")
 
 # video_path = "videos/video2.mp4"
 # cap = cv2.VideoCapture(video_path)  # 更改数字，切换不同的摄像头
@@ -15,7 +19,6 @@ while cap.isOpened():
     success, frame = cap.read()
 
     if success:
-
         # 记录推理时间
         start = time.perf_counter()
 
@@ -56,7 +59,7 @@ while cap.isOpened():
         cv2.imshow("YOLOv8n Inference", annotated_frame)
 
         # Break the loop if 'q' is pressed
-        if cv2.waitKey(1) & 0xFF == ord('q'):
+        if cv2.waitKey(1) & 0xFF == ord("q"):
             break
     else:
         # Break the loop if the end of the video is reached
