@@ -1,18 +1,17 @@
-import os
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
 import glob
+import os
 
 
 def remove_samples_with_high_class_labels(dataset_root):
-    """
-    删除YOLO数据集中标签ID大于等于10的样本
-    """
-
+    """删除YOLO数据集中标签ID大于等于10的样本."""
     # 定义数据集路径
-    labels_root = os.path.join(dataset_root, 'labels')
-    images_root = os.path.join(dataset_root, 'images')
+    labels_root = os.path.join(dataset_root, "labels")
+    images_root = os.path.join(dataset_root, "images")
 
     # 数据集划分目录
-    splits = ['train', 'val', 'test']
+    splits = ["train", "val", "test"]
 
     # 统计删除的文件数量
     removed_count = 0
@@ -38,7 +37,7 @@ def remove_samples_with_high_class_labels(dataset_root):
 
             # 检查标签文件中是否有类别ID >= 10
             try:
-                with open(label_file, 'r') as f:
+                with open(label_file) as f:
                     lines = f.readlines()
 
                 for line in lines:
@@ -63,7 +62,7 @@ def remove_samples_with_high_class_labels(dataset_root):
                 print(f"已删除标签文件: {label_file}")
 
                 # 删除对应的图像文件（尝试常见的图像格式）
-                image_extensions = ['.jpg', '.jpeg', '.png', '.bmp', '.tiff']
+                image_extensions = [".jpg", ".jpeg", ".png", ".bmp", ".tiff"]
                 image_removed = False
 
                 for ext in image_extensions:
